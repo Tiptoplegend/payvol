@@ -104,9 +104,10 @@ class _SignupState extends State<Signup>
                       child: Text(
                         "Create Account",
                         style: TextStyle(
+                          fontFamily: "Poppins",
                           color: Colors.white,
                           fontSize: 28,
-                          fontWeight: FontWeight.w700,
+                          fontWeight: FontWeight.w600,
                         ),
                       ),
                     ),
@@ -185,6 +186,10 @@ class _SignupState extends State<Signup>
                           child: _socialButton(
                             assetIconPath: "assets/google.png",
                             label: "Continue with Google",
+                            textStyle: const TextStyle(
+                              fontSize: 15,
+                              fontFamily: "Poppins",
+                            ),
                           ),
                         ),
                         const SizedBox(width: 12),
@@ -192,6 +197,10 @@ class _SignupState extends State<Signup>
                           child: _socialButton(
                             assetIconPath: "assets/apple.png",
                             label: "Continue with Apple",
+                            textStyle: const TextStyle(
+                              fontSize: 15,
+                              fontFamily: "Poppins",
+                            ),
                           ),
                         ),
                       ],
@@ -243,6 +252,7 @@ class _SignupState extends State<Signup>
       label,
       style: const TextStyle(
         color: Color(0xFFD6DAE0),
+        fontFamily: "Poppins",
         fontSize: 18,
         fontWeight: FontWeight.w500,
       ),
@@ -313,7 +323,14 @@ class _SignupState extends State<Signup>
             borderRadius: BorderRadius.circular(32),
           ),
         ),
-        child: const Text("Create Account"),
+        child: const Text(
+          "Create Account",
+          style: TextStyle(
+            fontFamily: "Poppins",
+            fontSize: 17,
+            
+          ),
+        ),
       ),
     );
   }
@@ -324,7 +341,7 @@ class _SignupState extends State<Signup>
         Expanded(
           child: Divider(
             color: Color.fromARGB(255, 139, 139, 255),
-            thickness: 1,
+            thickness: 0.5,
             height: 2,
           ),
         ),
@@ -334,6 +351,7 @@ class _SignupState extends State<Signup>
           style: TextStyle(
             color: Color(0xFFADB3BB),
             fontSize: 15,
+            fontFamily: "Poppins",
             fontWeight: FontWeight.w500,
           ),
         ),
@@ -341,7 +359,7 @@ class _SignupState extends State<Signup>
         Expanded(
           child: Divider(
             color: Color.fromARGB(255, 139, 139, 255),
-            thickness: 1,
+            thickness: 0.5,
             height: 2,
           ),
         ),
@@ -352,7 +370,7 @@ class _SignupState extends State<Signup>
   Widget _socialButton({
     IconData? icon,
     String? assetIconPath,
-    required String label,
+    required String label, required TextStyle textStyle,
   }) {
     return SizedBox(
       width: double.infinity,
@@ -363,6 +381,7 @@ class _SignupState extends State<Signup>
           foregroundColor: Colors.white,
           side: const BorderSide(
             color: Color.fromARGB(255, 176, 176, 255),
+            width: 0.3,
           ),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(32),
@@ -393,6 +412,7 @@ class _SignupState extends State<Signup>
         borderRadius: BorderRadius.circular(33),
         border: Border.all(
           color: const Color.fromARGB(255, 184, 184, 253),
+          width: 0.5,
         ),
       ),
       child: TextField(
@@ -426,7 +446,7 @@ class _SignupState extends State<Signup>
               borderRadius: BorderRadius.circular(6),
               border: Border.all(
                 color: Colors.white.withOpacity(0.7),
-                width: 2,
+                width: 0.8,
               ),
             ),
             child: _agreeTerms 
@@ -445,10 +465,18 @@ class _SignupState extends State<Signup>
                 fontSize: 14,
               ),
               children: const <TextSpan>[
-                TextSpan(text: "I agree to "),
+                TextSpan(text: " Agree to ",
+                style: TextStyle(
+                    fontFamily: "Poppins",
+                    fontWeight:FontWeight.w300, 
+                    color: Color(0xFFD6DAE0),
+                  ) 
+                ),
                 TextSpan(
                   text: "Terms & Privacy",
                   style: TextStyle(
+                    fontFamily: "Poppins",
+                    fontWeight: FontWeight.w300,
                     color: Color.fromARGB(255, 134, 134, 255),
                   ),
                 ),

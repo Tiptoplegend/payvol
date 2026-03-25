@@ -320,6 +320,7 @@ class _SigninState extends State<Signin>
         borderRadius: BorderRadius.circular(33),
         border: Border.all(
           color: const Color.fromARGB(255, 184, 184, 253),
+          width: 0.4,
         ),
       ),
       child: TextField(
@@ -350,6 +351,7 @@ class _SigninState extends State<Signin>
           foregroundColor: Colors.white,
           side: const BorderSide(
             color: Color.fromARGB(255, 176, 176, 255),
+            width: 0.3,
           ),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(32),
@@ -384,7 +386,7 @@ class _SigninState extends State<Signin>
               borderRadius: BorderRadius.circular(6),
               border: Border.all(
                 color: Colors.white.withOpacity(0.7),
-                width: 2,
+                width: 1.6,
               ),
             ),
             child: _rememberMe 
@@ -399,6 +401,7 @@ class _SigninState extends State<Signin>
           const Text(
             "Remember me",
             style: TextStyle(
+              fontFamily: "Poppins",
               color: Color(0xFFD6DAE0),
               fontSize: 15,
             ),
@@ -419,7 +422,7 @@ class _DividerWithText extends StatelessWidget {
         Expanded(
           child: Divider(
             color: Color.fromARGB(255, 139, 139, 255),
-            thickness: 1,
+            thickness: 0.5,
             height: 2,
           ),
         ),
@@ -427,6 +430,7 @@ class _DividerWithText extends StatelessWidget {
         Text(
           "Or continue with",
           style: TextStyle(
+            fontFamily: "Poppins",
             color: Color(0xFFADB3BB),
             fontSize: 15,
             fontWeight: FontWeight.w500,
@@ -436,7 +440,7 @@ class _DividerWithText extends StatelessWidget {
         Expanded(
           child: Divider(
             color: Color.fromARGB(255, 139, 139, 255),
-            thickness: 1,
+            thickness: 0.5,
             height: 2,
           ),
         ),
