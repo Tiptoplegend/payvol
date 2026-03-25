@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:payvol_app/login.dart';
+
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -47,6 +49,16 @@ class _SplashScreenState extends State<SplashScreen>
         curve: const Interval(0.3, 0.8, curve: Curves.easeOutCubic),
       ),
     );
+
+    _controller.addStatusListener((AnimationStatus status) {
+      if (status == AnimationStatus.completed && mounted) {
+        Navigator.of(context).pushReplacement(
+          MaterialPageRoute<void>(
+            builder: (_) => const Login(),
+          ),
+        );
+      }
+    });
 
     // Start immediately
     _controller.forward();
