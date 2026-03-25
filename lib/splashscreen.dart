@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:payvol_app/login.dart';
+import 'package:payvol_app/signin.dart';
 
 
 class SplashScreen extends StatefulWidget {
@@ -54,7 +54,7 @@ class _SplashScreenState extends State<SplashScreen>
       if (status == AnimationStatus.completed && mounted) {
         Navigator.of(context).pushReplacement(
           MaterialPageRoute<void>(
-            builder: (_) => const Login(),
+            builder: (_) => const Signin(),
           ),
         );
       }
@@ -126,7 +126,7 @@ class _SplashScreenState extends State<SplashScreen>
                       tag: 'payvol_logo',
                       child: Image.asset(
                         'assets/payvol_logo_transparent.png',
-                        width: MediaQuery.of(context).size.width * 0.40,
+                        width: 170,
                         fit: BoxFit.contain,
                       ),
                     ),
@@ -176,8 +176,8 @@ class _SplashScreenState extends State<SplashScreen>
                           'Empowering Your Payments',
                           style: TextStyle(
                             color: Colors.white.withOpacity(0.9),
-                            fontSize: 12,
-                            fontWeight: FontWeight.w600,
+                            fontFamily: "Poppins",
+                            fontSize: 15,
                             letterSpacing: 2.5,
                           ),
                         ),
